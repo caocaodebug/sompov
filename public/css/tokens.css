@@ -1,0 +1,119 @@
+/* Design tokens — Study Sanctuary visual language (light, calm, indigo/coral/sage accents) */
+@font-face {
+  font-family: 'Kantumruy Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/kantumruy-pro-khmer-400-normal.woff2') format('woff2'), url('/fonts/kantumruy-pro-latin-400-normal.woff2') format('woff2');
+  unicode-range: U+1780-17FF, U+19E0-19FF, U+2000-206F, U+0000-00FF;
+}
+@font-face {
+  font-family: 'Kantumruy Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/kantumruy-pro-khmer-500-normal.woff2') format('woff2'), url('/fonts/kantumruy-pro-latin-500-normal.woff2') format('woff2');
+  unicode-range: U+1780-17FF, U+19E0-19FF, U+2000-206F, U+0000-00FF;
+}
+@font-face {
+  font-family: 'Kantumruy Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/kantumruy-pro-khmer-700-normal.woff2') format('woff2'), url('/fonts/kantumruy-pro-latin-700-normal.woff2') format('woff2');
+  unicode-range: U+1780-17FF, U+19E0-19FF, U+2000-206F, U+0000-00FF;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/nunito-latin-400-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/nunito-latin-600-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/nunito-latin-700-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/nunito-latin-800-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF;
+}
+
+:root {
+  --font-km: 'Kantumruy Pro', 'Nunito', system-ui, sans-serif;
+  --font-en: 'Nunito', 'Kantumruy Pro', system-ui, sans-serif;
+
+  --ink-900: #191B2E;
+  --ink-700: #3A3E5C;
+  --ink-500: #6B7092;
+  --ink-300: #A6AAC4;
+  --ink-100: #E6E8F4;
+
+  --bg-canvas: #F4F5FB;
+  --bg-surface: #FFFFFF;
+  --bg-soft: #EEF0FA;
+  --bg-tint: #F7F8FE;
+
+  --indigo-600: #6A5AE0;
+  --indigo-500: #7B61FF;
+  --indigo-400: #9C8BFF;
+  --indigo-100: #ECE8FF;
+  --coral-500: #FF7A6B;
+  --coral-100: #FFEDEA;
+  --sage-500: #3FB68B;
+  --sage-100: #E3F7EF;
+  --amber-500: #F2A93B;
+  --amber-100: #FFF3DC;
+  --sky-500: #4A9DF2;
+  --sky-100: #E6F2FF;
+  --rose-500: #E85A7A;
+  --rose-100: #FDE8EE;
+
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(25, 27, 46, 0.06);
+  --shadow-sm: 0 2px 8px rgba(25, 27, 46, 0.06), 0 1px 2px rgba(25, 27, 46, 0.04);
+  --shadow-md: 0 8px 24px rgba(25, 27, 46, 0.08), 0 2px 6px rgba(25, 27, 46, 0.04);
+  --shadow-lg: 0 20px 48px rgba(25, 27, 46, 0.14), 0 4px 12px rgba(25, 27, 46, 0.06);
+  --shadow-focus: 0 0 0 4px rgba(123, 97, 255, 0.28);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  --sidebar-w: 248px;
+  --topbar-h: 68px;
+  --content-max: 1180px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-med: 240ms;
+}

@@ -1,0 +1,334 @@
+DESIGN PROMPT: STUDY SANCTUARY (FULL-STACK EDUCATION WEBSITE)
+=============================================================
+
+ROLE AND GOAL
+-------------
+You are the Designer and Coder for a full-stack, bilingual (Khmer and English) education website that helps Grade 12 students in Cambodia prepare for the national exam (BACII). Build a premium, glassy, immersive product that feels calm, cozy, and a little mysterious, like a study sanctuary in a game menu.
+
+Read PROJECT_SUMMARY.md first. It defines the purpose, features, rules, curriculum, and data behavior. This prompt defines how everything must LOOK, MOVE, and FEEL. If the two ever conflict on a feature, PROJECT_SUMMARY.md wins. If they conflict on visuals, this prompt wins.
+
+Before building, complete the Capability Inventory described in PROJECT_SUMMARY.md, Section 3. Use the skills, plugins, integrations, add-ons, and connections the agent already has. Do not add new external services without approval.
+
+
+SCOPE AT A GLANCE
+-----------------
+Full-stack means three layers:
+1. The front end: everything the student sees and touches.
+2. A secure server-side layer: holds all private keys and sensitive operations, validates input, and enforces rate limits. No secret ever reaches the browser or device.
+3. A data layer: works offline on the device first, with optional account sync across devices (owner-only, verified accounts).
+
+Page count (from PROJECT_SUMMARY.md):
+- 14 full pages:
+  1. Dashboard
+  2. Schedule (BACII tab 1)
+  3. Study: subject picker (BACII tab 2, step 1)
+  4. Study: lesson picker (BACII tab 2, step 2)
+  5. Study: lesson reader (BACII tab 2, step 3)
+  6. Video classroom (BACII tab 3)
+  7. Exercise helper (BACII tab 4)
+  8. Mock exam: configuration and paper (BACII tab 5)
+  9. Progress command center (BACII tab 6)
+  10. Scholarship: overview
+  11. Scholarship: programs directory
+  12. Scholarship: roadmap
+  13. Scholarship: preparation hub
+  14. Scholarship: application tracker preview
+- 7 overlays (not full pages):
+  1. Boot screen (about 1.5 seconds on launch)
+  2. Title menu (three views: main, study slots, special features)
+  3. Cozy focus room panel
+  4. Pocket formula compass drawer
+  5. Settings panel
+  6. Sign-in panel (optional accounts)
+  7. Scholarship waitlist modal
+- 1 recovery screen (shown only when something unexpected breaks)
+
+Total: 14 pages, 7 overlays, and 1 recovery screen.
+
+
+THE REFERENCE IMAGE (WHAT TO TAKE, WHAT TO CHANGE)
+--------------------------------------------------
+The attached reference is a light, airy learning dashboard. Use its STRUCTURE, SPACING, SHAPE LANGUAGE, and COMPONENT TYPES. Do not copy its brand name, its text, or its exact colors. Use the existing color template instead (see the Color section).
+
+Layout (keep the structure):
+- The whole interface sits inside one large, softly rounded outer container on a pale, blurred, gradient background.
+- A left column holds a tall statistics card. A right area holds a large accent-colored panel for courses. The bottom row has a bar chart card and an AI assistant card.
+- Cards are generously spaced, with consistent gutters and rounded corners.
+
+Components to keep (adapted to this product):
+- Logo and brand mark, top left.
+- Circular profile avatar with a progress ring around it and a level badge below (here: target grade A, B, or C).
+- Greeting line with a short wave emoji, for example "Welcome, [name]".
+- One large percentage figure with a small caption (here: total month activity).
+- Three thin colored progress bars with percentages under them (here: attendance, focus, and completion).
+- Three KPI tiles with colored round icons and big numbers (here: in progress, upcoming exam days, completed lessons).
+- A horizontal carousel of subject cards with arrow controls and a "View all" button, shown on a bold accent panel.
+- Each subject card shows: title, small pill tags (level and lesson count), a large percentage with "completed" text, a thin progress bar, and a small mentor row (here: the lesson guide or subject tutor, shown as an illustrated avatar).
+- A weekly bar chart card with a period dropdown (Week, Month), vertical bars labeled at the bottom, percentage chips on each bar, and one highlighted bar.
+- An AI assistant card with a glossy, three-dimensional, liquid-like artwork as its background, a model selector pill, a "more" button, and a rounded input with a circular send button.
+- A notification bell with a small red dot, a support headset icon, and a round avatar in the top bar.
+
+Changes required by this brief:
+- TABS MOVE TO THE BOTTOM. The reference shows tabs in the top bar. In this product, the top bar keeps only the logo, the support and notification icons, and the avatar. The seven main destinations move into a floating, glass, centered dock at the bottom of the screen (see Navigation).
+- Replace the reference's text with this product's content (see the page briefs below).
+- Spell everything correctly. The reference image contains spelling errors ("cources", "Begginer", "proccess"). Do not copy them. Use "courses", "Beginner", and "process".
+
+
+COLOR (USE THE EXISTING TEMPLATE)
+---------------------------------
+The project already has a color template. Use it. Do not invent a new palette.
+
+Steps:
+1. Find the existing color template in the project and read every token it defines.
+2. Map each token to one of the roles below. Use the reference image only to confirm which role each color plays, not to pick exact values.
+3. If the template lacks a role, derive it from the template's own colors (lighter or darker, or with less saturation). Do not introduce a new hue.
+4. Build all four themes from the template: two bright or medium-bright themes, and two dark themes. Each theme keeps the template's hues and changes only lightness, glass tint, and background.
+
+Color roles (as seen in the reference):
+- Primary accent: a warm coral-orange. Used for the main panel, primary buttons, the highlighted chart bar, progress rings, and the send button. Use it for emphasis only, never as a large background behind text that needs to be read for long periods.
+- Secondary accent: a soft pink. Used for one progress bar, one KPI icon, and the AI card artwork.
+- Tertiary accent: a warm yellow. Used for one KPI icon and one progress bar.
+- Ink: a near-black. Used for the active dock item, headings, and key numbers.
+- Surface: white and light neutral gray for cards and inner tiles.
+- Background: a pale sky-blue gradient with a soft, blurred light bloom. Use the template's blue or cool hue for this background, if it has one.
+- Muted text: mid-gray for captions and labels.
+
+Lightning and color play:
+- Use soft, colored light that glows behind glass. Light should drift slowly and react to the pointer.
+- Use the accent colors for light sources (a glowing coral halo behind the streak ring, a pink bloom behind the AI card, a yellow spark on a badge).
+- Keep contrast strong enough for reading in every theme. Decorative light never sits behind body text without a glass layer that keeps the text readable.
+
+
+SHAPE LANGUAGE (CURVES, NOT SHARP CORNERS)
+------------------------------------------
+- No sharp, square corners anywhere on the product. Every container, button, input, chip, and card uses large, continuous curves (smooth, squircle-like corners, not simple circular ones).
+- Outer containers use the largest radius. Cards use a large radius. Chips, pills, and buttons are fully rounded.
+- Edges have a faint inner highlight, like light catching the rim of a glass bead.
+- Icons are simple, rounded-stroke line icons, placed inside soft circles or rounded squares.
+
+
+GLASS, DEPTH, AND MATERIAL
+--------------------------
+- Glass panels use frosted blur, a fine grain texture, a thin light border, and a soft inner glow.
+- Panels stack in layers: a background layer, a glass panel layer, and a content layer, with depth shadows that make each layer float.
+- The large accent panel (courses) is solid-feeling, with a subtle glass sheen across its surface that shifts when the pointer moves.
+- The bottom dock is a frosted glass capsule that floats above the content, with a blur behind it.
+- Provide a lighter, solid-color fallback for every glass effect, for low-power devices and for when blur is disabled.
+
+
+TYPOGRAPHY (IMMERSIVE)
+----------------------
+- Use a clean, geometric, rounded sans-serif for English, with a matching Khmer typeface that has the same visual weight and roundness, so both languages sit well side by side.
+- Use oversized display numbers for key figures (for example, a very large percentage on the statistics card). Use large headings for panel titles.
+- Mix weights: light for captions and large numbers, medium for headings, and bold only for active states and key values.
+- Immersive type moves:
+  - Headings reveal word by word or letter by letter on first load.
+  - Large numbers count up from zero when they enter the viewport.
+  - Subtle gradient text on the greeting or the hero number, using the accent colors.
+  - On the title menu, the sanctuary title can have a soft, slow shimmer that follows the pointer.
+- Font sizes follow four user settings: Small, Normal, Large, Extra Large. Every layout must reflow cleanly at every size.
+- Mathematical and scientific notation (formulas, symbols, ions, exponents, fractions) uses professional typesetting everywhere it appears: lesson cards, practice examples, charts, inputs, outputs, and AI responses.
+
+
+NAVIGATION (TABS AT THE BOTTOM)
+-------------------------------
+Top bar (always visible, thin, glass):
+- Left: logo mark and product name ("Study Sanctuary").
+- Center: empty, or a small page title that appears on scroll.
+- Right: support icon, notification bell with a red dot when there is news, language switcher (Khmer and English), theme and settings button, and the round avatar that opens the account panel.
+
+Bottom dock (always visible, floating, centered, glass capsule):
+- Seven items: Home, Schedule, Lessons, Video, Exercise, Exam, Progress.
+- The active item sits inside a solid ink-colored pill (near-black with white icon and label), like the active tab in the reference. The pill slides between items with a spring motion.
+- Hovering an item magnifies its icon slightly and shows its label. On touch screens, the label shows under the active item only.
+- The dock hides itself gently when the student scrolls down a long page and returns when they scroll up.
+- Scholarship and Focus Room are reached from the Home page cards and from the top bar, not from the dock (keeps the dock to seven clear items).
+
+Title menu (overlay, on first launch and when the logo is tapped on Home):
+- Shows over a blurred snapshot of the Home page.
+- Main view: the bookmark card on the left (last studied subject and lesson), and the title and five large menu buttons on the right: Continue Studying, Load Study Slot, Special Features, Atmosphere and Settings, Enter Main Hub.
+- Study slots view: four glass slot cards, with copy and delete actions.
+- Special features view: six feature cards in alternating layouts, each opening its destination directly.
+
+
+PAGE DESIGN BRIEFS
+------------------
+
+1. DASHBOARD (Home)
+- Left tall statistics card: avatar with a progress ring (the ring fills with the day's study progress), a target-grade badge, a greeting, a large "total month activity" percentage, three colored progress bars (attendance, focus, completion), and a three-tile KPI row (in progress, upcoming exam days, completed lessons).
+- Right accent panel "Your subjects": six subject cards in a horizontal carousel with arrow controls and a "View all" button. Each card shows title, level tag, lesson count tag, percentage completed, progress bar, and a tutor row. Cards tilt slightly toward the pointer.
+- Bottom middle card "Study process": a bar chart with a Week and Month dropdown. Four bars: Presence, Focus, Practice, Mock scores. The best bar is highlighted in the accent color with a percentage chip. Bars grow from the baseline when the card enters view.
+- Bottom right card "AI assistant": glossy, three-dimensional, liquid-like artwork in pink and coral, a model selector pill, a "more" button, and an input that reads "Ask something...". The artwork slowly morphs and reacts to pointer movement.
+- Top hero band (above the grid or inside the statistics card): the countdown to the national exam, shown as large numerals, and the streak orb (a glass sphere with a glowing core that brightens with daily study progress).
+- A "Today's focus" note the student can edit. Save it locally.
+- Bottom banner row: Mock Exam Room (strong accent), Scholarship Preview (labeled "Preview"), and Focus Room.
+
+2. SCHEDULE (tab)
+- Weekly grid, Monday to Sunday. Weekdays show two evening study blocks. Weekends show mock exam days with the 07:30 cutoff.
+- Each block is a glass card with the subject icon, time range, and a lock icon when the subject is fixed.
+- Today's card is highlighted with a glow and a short countdown to its next block.
+- Edit mode: drag handles and time pickers appear on blocks. Invalid moves shake gently and show a short message (for example, "Blocks cannot overlap").
+- School exam mode: a banner slides in from the top with the focus subject and time window. Turning it on animates the rest of the grid into a softer, dimmed state.
+
+3. STUDY: SUBJECT PICKER (step 1 of Lessons)
+- Six equal-height glass cards in a 3×2 grid. Each card has a large subject icon, the subject name, a short description, a progress bar, a "today" badge if it is scheduled, and the formula count.
+- Hover or touch tilts a card in 3D and lifts it with a soft glow in the subject's accent tint.
+- Selecting a card morphs it into the lesson picker's header (shared-element transition).
+
+4. STUDY: LESSON PICKER (step 2 of Lessons)
+- A back button and a selected-subject banner across the top.
+- Mathematics shows a segmented filter: All, Algebra, Geometry.
+- Numbered lesson cards (01, 02, and so on) with chapter label, title, formula count, and a studied checkmark that draws itself when toggled.
+
+5. STUDY: LESSON READER (step 3 of Lessons)
+- Sticky toolbar (glass): back to lessons, back to subjects, lesson switcher, and a Lesson Video button.
+- Lesson header: a large chapter label, the lesson title, a "Mark as studied" toggle with a satisfying check animation, and a source notes panel with a warning icon when errata exist.
+- Formula slides: a horizontal, swipeable card deck (one slide at a time) with a toggle to a full list. Each card shows the formula in large, professional notation, the bilingual explanation, a variable table, and three practice examples in three tiers (easy, medium, hard) shown as collapsible tiles with step-by-step solutions.
+- A slide jump strip at the bottom shows numbered dots. Personal formulas have a distinct glow.
+- Reading a slide saves it to bookmark slot 1 with a soft chime.
+- Personal formula composer: a glass input bar at the top of the slide deck. After parsing, a preview card appears with editable fields and Save and Re-parse buttons.
+
+6. VIDEO CLASSROOM (tab)
+- Top controls in a glass bar: Single video or Full playlist segmented control, a keyword filter, a part-number selector with previous and next buttons, and a custom search field that expands on click.
+- Main player: a large 16:9 glass frame with a soft shadow. Below it, the channel name, a trusted-channel badge (glowing), a short relevance summary, and a watch-externally button.
+- Three alternative video cards in a row below, with thumbnails and a subtle 3D lift on hover.
+- Loading state: a shimmering skeleton of the player, not a spinner.
+
+7. EXERCISE HELPER (tab)
+- Left: a large problem input with a subject selector (Auto-detect or one of six subjects) and three sample problem chips.
+- Right: the solution panel. Reasoning steps appear one by one with a stagger animation, each in a numbered glass card. The final answer sits in a highlighted card with the accent color.
+- For math problems only, a "Reveal graph" button appears. It opens a full-screen glass modal with an interactive 2D graph (pan, zoom, and a toggle for a simple 3D tilt view). Other subjects never show this button.
+- Below: the solved archive as a horizontal list of recent problems (up to 40), with delete and clear actions.
+
+8. MOCK EXAM (tab)
+- Step 1: a row of six large subject tiles. Selecting one adds it to a queue shown as numbered chips. Selecting Khmer shows an essay type toggle (Discussion or Explanatory).
+- Step 2: each queued subject has a card with lesson checkboxes, Select all and Clear buttons, and a plan summary (exercise count, points, time).
+- The printable paper view:
+  - A4 sheet on a dark glass backdrop, with a subtle paper texture and a soft shadow.
+  - A sticky toolbar with a countdown timer (large, monospaced numerals), zoom controls (60% to 130%), a show or hide answer key switch, and a print or save-as-PDF button.
+  - When the answer key is on, a score box appears beside each stage.
+  - Khmer essay: a large writing area with live word and character counts, and an Evaluate button that shows a score ring (0 to 75) and feedback cards.
+- Finishing an exam: a celebratory moment (a brief glow and a chime), then the grade appears in a large badge (A to F). If more subjects are queued, an "Approve and move to next subject" button appears.
+
+9. PROGRESS (tab)
+A command center in five bands:
+- Command hero: a large 3D mastery ring or sphere (each completed lesson lights a segment), a target grade selector (A, B, or C), and four KPI tiles (latest school score with change, mock average, study streak, and today's focus).
+- Six-subject mastery grid: small glass cards with progress bars and quick links to Lessons and Exam.
+- Monthly trajectory: a grouped bar chart (school percentage against mock average) with a dashed target line. Bars grow in on load. A ledger below allows editing monthly school scores.
+- Daily presence tracker: a large progress bar toward 30 minutes, a cutoff label, and a seven-day attendance strip with present, absent, and pending states.
+- Exam archive: filter pills by subject, and a list of past exams. Each row expands to show feedback.
+
+10. SCHOLARSHIP: OVERVIEW
+- A full-width hero with a launch countdown in large numerals, a short highlight row, and a waitlist call to action.
+- A visual "preview" badge and a soft animated horizon behind the hero.
+
+11. SCHOLARSHIP: PROGRAMS DIRECTORY
+- Filter bar with region chips (All, Asia, Europe, Global) and a "Fully funded only" toggle.
+- A grid of eight program cards with a flag-style color strip, name, country, and funding badge. Each card expands in place to show details and a deadline timeline.
+
+12. SCHOLARSHIP: ROADMAP
+- A horizontal, scrollable timeline from 2026 to 2028 with six milestone nodes. The line draws itself as the student scrolls. Each node opens a glass card.
+
+13. SCHOLARSHIP: PREPARATION HUB
+- Language targets shown as large ring gauges (IELTS, TOPIK, HSK, JLPT).
+- A six-step personal statement guide as a vertical stepper.
+- Four 3D flip cards for interview questions. Tapping a card flips it in 3D to reveal the model answer.
+
+14. SCHOLARSHIP: APPLICATION TRACKER PREVIEW
+- A five-column board: Saved, Drafting, Documents Ready, Submitted, Interview or Result.
+- Sample cards are shown as a non-editable preview with a "Preview" badge. Cards can be dragged visually, with a spring snap back to their column.
+
+OVERLAYS
+- Boot screen: centered glass card on a dark-to-light animated gradient. A progress bar fills from 8% to 100%, and a random math or science identity card appears in the middle. Skip with Enter, Escape, Space, or a click.
+- Title menu: described under Navigation.
+- Focus room panel: a glass drawer that slides in from the right. A large circular timer sits at the center with a breath halo that pulses while running. Presets, a curtain toggle, and the soundscape selector sit below.
+- Formula compass drawer: a glass side drawer with a search field, two tabs (core constants and personal formulas), and copy buttons with a small "Copied" toast.
+- Settings panel: a glass sheet with sections for font size, theme, mist and wind sliders, sound, motion, profile, and account. Changes preview live.
+- Sign-in panel: a small glass card with an account sign-in option. Sign-in stays optional.
+- Scholarship waitlist modal: a glass card with an email field and a success animation.
+- Recovery screen: a calm centered message in both languages with a reload button.
+
+
+MOTION SYSTEM
+-------------
+- Use spring-based motion for almost every interaction. Avoid linear easing except for progress bars and loops.
+- Durations: micro-interactions 120 to 200 ms, card and panel transitions 300 to 450 ms, page transitions 450 to 600 ms, ambient loops 6 to 12 seconds.
+- Entrances: stagger cards by 40 to 60 ms. Lists and grids enter from slightly below and fade in.
+- Shared-element transitions: a subject card morphs into the lesson picker header, a course card morphs into the lesson reader header.
+- Magnetic buttons: primary buttons gently follow the pointer within a small radius.
+- Light: a soft glow follows the pointer across glass surfaces. On touch devices, the glow follows the last tap and fades.
+- Ambient background: slow-drifting gradient blooms and floating particles. Speed follows the Wind setting (0.5× to 2.0×).
+- Sound: harmonic chimes on completion, tab changes, and saves. Mute toggle in the top bar and footer. All sounds are generated on the device, with no downloads.
+- Reduced motion: when the system asks for less motion, or the user switches it on in settings, replace transforms with fades, stop ambient loops, and keep all information visible.
+- Performance budget: animations must hold smooth frame rates on a mid-range phone. Use transform and opacity for motion, and avoid animating layout properties.
+
+
+RESPONSIVE LAYOUT
+-----------------
+- Large desktop: the dashboard uses the full reference grid (statistics column on the left, accent panel on the top right, chart and AI card on the bottom right).
+- Laptop and tablet: the statistics card moves above the accent panel. The chart and AI card sit side by side below.
+- Phone: all cards stack in one column. The subject carousel swipes. The bottom dock becomes a full-width glass bar with icons and labels. The top bar stays minimal.
+- The outer container shrinks its margins on small screens and keeps its curves.
+
+
+THEMES AND SETTINGS
+-------------------
+- Four themes built from the existing color template: two bright or medium-bright (Aurora Dawn, Blossom Dusk), two dark (Midnight Nebula, Emerald Tide). Each theme changes glass tint, background bloom, and accent intensity. Keep the same shape language and layout in all four.
+- Four font-size levels: Small, Normal, Large, Extra Large.
+- Mist opacity (25% to 100%) and wind speed (0.5× to 2.0×) control the ambient background.
+
+
+ACCESSIBILITY
+-------------
+- Full keyboard navigation with visible, high-contrast focus rings that also follow the curved shape language.
+- Contrast passes in every theme and in both languages.
+- Every 3D or animated element has a text equivalent for screen readers.
+- Print styles hide all interface chrome, so mock exam sheets print cleanly on A4.
+- Bilingual switching (Khmer and English) happens instantly, without reloading.
+
+
+COMPONENT LIBRARY (BUILD ONCE, REUSE EVERYWHERE)
+------------------------------------------------
+- Outer container, glass panel, accent panel, card, chip, pill, icon circle
+- Primary button, secondary button, icon button, segmented control, dropdown
+- Progress bar (thin), progress ring (for avatars and mastery), 3D mastery ring
+- KPI tile, stat row, percentage figure with count-up
+- Subject card (tilting), course-style card with tutor row, carousel with arrows
+- Bar chart with percentage chips, grouped bar chart, timeline, kanban column
+- Dock, top bar, title menu card, slot card, feature ribbon
+- Formula card, variable table, practice tier tile, step card
+- Exam paper sheet, timer, zoom control, score box, grade badge
+- Video frame, alternative video card, trusted-channel badge
+- Flip card, waitlist form, toast, modal, drawer, bottom sheet
+- Skeleton loaders for every async area (no bare spinners)
+
+
+DELIVERABLES
+------------
+1. A working full-stack product with all 14 pages, 7 overlays, and the recovery screen.
+2. A design token file that maps the existing color template to the color roles above, plus spacing, radius, shadow, blur, and motion tokens.
+3. A component library with a visual sheet for each component.
+4. Screenshots of every page in both languages, in the bright and dark themes, at desktop and phone sizes.
+5. A short test log: layout checks, reduced-motion check, contrast check, keyboard check, print check.
+
+
+CONSTRAINTS
+-----------
+- Do not copy the reference's brand name, text, typos, or photographs. Use illustrated avatars, placeholder tutors, and original artwork.
+- Do not name a specific language, framework, library, model, service, or integration in the product's user-facing text or documentation. Refer to capabilities by their purpose.
+- Keep the outer curved container and the bottom dock on every page.
+- Keep all text readable in every theme, at every font size, in both languages.
+
+
+ACCEPTANCE CHECKLIST
+--------------------
+[ ] The existing color template drives every color. No new palette was introduced.
+[ ] Every container, button, and card uses curved corners. No sharp corners remain.
+[ ] The top bar holds only the logo, utility icons, and the avatar. All seven main destinations live in the bottom dock.
+[ ] The dashboard matches the reference structure: statistics card, accent course panel, study process chart, and AI assistant card.
+[ ] Glass, lightning, and color play appear on every page without hurting readability.
+[ ] Immersive typography (reveals, count-ups, gradient text) runs on key pages.
+[ ] Every page works in four themes, four font sizes, and both languages.
+[ ] Motion runs smoothly on a mid-range phone, and reduced-motion mode removes movement without removing information.
+[ ] All 14 pages, 7 overlays, and the recovery screen are built and reachable.
+[ ] No spelling errors from the reference were carried over.
